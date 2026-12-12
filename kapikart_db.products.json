@@ -1,0 +1,54 @@
+[{
+  "_id": "SKU-IND-01",
+  "name": "Baba Budangiri Single Estate",
+  "origin": "Chikmagalur",
+  "roast": "medium",
+  "weight_g": 250,
+  "price_inr": 480,
+  "stock_units": 35
+},
+{
+  "_id": "SKU-IND-02",
+  "name": "Coorg Monsoon Malabar",
+  "origin": "Coorg",
+  "roast": "dark",
+  "weight_g": 250,
+  "price_inr": 520,
+  "stock_units": 0
+},
+{
+  "_id": "SKU-IND-03",
+  "name": "Araku Valley Organic Reserve",
+  "origin": "Araku Valley",
+  "roast": "light",
+  "weight_g": 250,
+  "price_inr": 590,
+  "stock_units": 22
+},
+{
+  "_id": "SKU-IND-04",
+  "name": "Nilgiri Frost Peaberry",
+  "origin": "Nilgiris",
+  "roast": "medium-dark",
+  "weight_g": 500,
+  "price_inr": 750,
+  "stock_units": 14
+},
+{
+  "_id": "SKU-IND-05",
+  "name": "South Indian Filter Kaapi Blend",
+  "origin": "Chikmagalur",
+  "roast": "dark",
+  "weight_g": 500,
+  "price_inr": 440,
+  "stock_units": 48
+},
+{
+  "_id": "SKU-IND-06",
+  "name": "Ratnagiri Honey Process",
+  "origin": "Chikmagalur",
+  "roast": "light",
+  "weight_g": 250,
+  "price_inr": 640,
+  "stock_units": 19
+}]

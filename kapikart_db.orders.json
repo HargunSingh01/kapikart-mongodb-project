@@ -1,0 +1,202 @@
+[{
+  "_id": "ORD-202612-101",
+  "status": "delivered",
+  "payment_method": "UPI",
+  "ordered_at": {
+    "$date": "2026-12-01T08:30:00.000Z"
+  },
+  "delivered_at": {
+    "$date": "2026-12-03T08:30:00.000Z"
+  },
+  "total_amount_inr": 960,
+  "customer": {
+    "cust_id": "C-501",
+    "name": "Ananya Rao",
+    "city": "Bengaluru",
+    "pincode": "560038"
+  },
+  "items": [
+    {
+      "sku_id": "SKU-IND-01",
+      "qty": 2,
+      "unit_price_inr": 480
+    }
+  ]
+},
+{
+  "_id": "ORD-202612-102",
+  "status": "delivered",
+  "payment_method": "Card",
+  "ordered_at": {
+    "$date": "2026-12-02T08:30:00.000Z"
+  },
+  "delivered_at": {
+    "$date": "2026-12-04T08:30:00.000Z"
+  },
+  "total_amount_inr": 960,
+  "customer": {
+    "cust_id": "C-502",
+    "name": "Rohan Kulkarni",
+    "city": "Pune",
+    "pincode": "411004"
+  },
+  "items": [
+    {
+      "sku_id": "SKU-IND-02",
+      "qty": 1,
+      "unit_price_inr": 520
+    },
+    {
+      "sku_id": "SKU-IND-05",
+      "qty": 1,
+      "unit_price_inr": 440
+    }
+  ]
+},
+{
+  "_id": "ORD-202612-103",
+  "status": "delivered",
+  "payment_method": "UPI",
+  "ordered_at": {
+    "$date": "2026-12-03T08:30:00.000Z"
+  },
+  "delivered_at": {
+    "$date": "2026-12-04T08:30:00.000Z"
+  },
+  "total_amount_inr": 590,
+  "customer": {
+    "cust_id": "C-503",
+    "name": "Meera Iyer",
+    "city": "Mumbai",
+    "pincode": "400050"
+  },
+  "items": [
+    {
+      "sku_id": "SKU-IND-03",
+      "qty": 1,
+      "unit_price_inr": 590
+    }
+  ]
+},
+{
+  "_id": "ORD-202612-104",
+  "status": "shipped",
+  "payment_method": "UPI",
+  "ordered_at": {
+    "$date": "2026-12-03T08:30:00.000Z"
+  },
+  "delivered_at": null,
+  "total_amount_inr": 1500,
+  "customer": {
+    "cust_id": "C-504",
+    "name": "Kabir Malhotra",
+    "city": "Delhi",
+    "pincode": "110016"
+  },
+  "items": [
+    {
+      "sku_id": "SKU-IND-04",
+      "qty": 2,
+      "unit_price_inr": 750
+    }
+  ]
+},
+{
+  "_id": "ORD-202612-105",
+  "status": "delivered",
+  "payment_method": "COD",
+  "ordered_at": {
+    "$date": "2026-12-05T08:30:00.000Z"
+  },
+  "delivered_at": {
+    "$date": "2026-12-07T08:30:00.000Z"
+  },
+  "total_amount_inr": 1320,
+  "customer": {
+    "cust_id": "C-505",
+    "name": "Divya Reddy",
+    "city": "Hyderabad",
+    "pincode": "500033"
+  },
+  "items": [
+    {
+      "sku_id": "SKU-IND-05",
+      "qty": 3,
+      "unit_price_inr": 440
+    }
+  ]
+},
+{
+  "_id": "ORD-202612-106",
+  "status": "shipped",
+  "payment_method": "Card",
+  "ordered_at": {
+    "$date": "2026-12-06T08:30:00.000Z"
+  },
+  "delivered_at": null,
+  "total_amount_inr": 1120,
+  "customer": {
+    "cust_id": "C-506",
+    "name": "Vikram Nair",
+    "city": "Bengaluru",
+    "pincode": "560001"
+  },
+  "items": [
+    {
+      "sku_id": "SKU-IND-06",
+      "qty": 1,
+      "unit_price_inr": 640
+    },
+    {
+      "sku_id": "SKU-IND-01",
+      "qty": 1,
+      "unit_price_inr": 480
+    }
+  ]
+},
+{
+  "_id": "ORD-202612-107",
+  "status": "cancelled",
+  "payment_method": "UPI",
+  "ordered_at": {
+    "$date": "2026-12-07T08:30:00.000Z"
+  },
+  "delivered_at": null,
+  "total_amount_inr": 1040,
+  "customer": {
+    "cust_id": "C-501",
+    "name": "Ananya Rao",
+    "city": "Bengaluru",
+    "pincode": "560038"
+  },
+  "items": [
+    {
+      "sku_id": "SKU-IND-02",
+      "qty": 2,
+      "unit_price_inr": 520
+    }
+  ]
+},
+{
+  "_id": "ORD-202612-108",
+  "status": "shipped",
+  "payment_method": "UPI",
+  "ordered_at": {
+    "$date": "2026-12-08T08:30:00.000Z"
+  },
+  "delivered_at": null,
+  "total_amount_inr": 1180,
+  "customer": {
+    "cust_id": "C-503",
+    "name": "Meera Iyer",
+    "city": "Mumbai",
+    "pincode": "400050"
+  },
+  "items": [
+    {
+      "sku_id": "SKU-IND-03",
+      "qty": 2,
+      "unit_price_inr": 590
+    }
+  ]
+}]
